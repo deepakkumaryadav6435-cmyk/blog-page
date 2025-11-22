@@ -1,0 +1,62 @@
+*{
+    background-color: rgb(14, 1, 1);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+}
+.header1{
+    flex: 3;
+    text-align: left;
+    
+
+}
+.logo{
+    flex: 1;
+}
+.header2{
+    flex: 5;
+    text-align: center;
+    padding: 10px;
+}
+.header3{
+    flex: 2;
+    text-align: right;
+    padding: 10px;
+}
+main{
+    display: flex;
+}
+.s1{
+    flex: 1;
+ 
+}
+details{
+    border-bottom: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+}
+details:hover{
+    background-color: rgb(162, 230, 36);
+}
+summary{
+    text-decoration: dashed underline;
+}
+summary:hover{
+    background-color: rgb(13, 242, 204);
+}
+
+.s2{
+    flex: 3;
+    padding: 10px;
+
+}
+#img1{
+margin: auto;
+}
+.s3{
+    flex: 1;
+    border: 5px solid white;
+}
